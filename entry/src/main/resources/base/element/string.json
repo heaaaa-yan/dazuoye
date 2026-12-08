@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "一杯刚好智能咖啡机交互模拟系统"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "调配专属风味，体验智能温控与缺水联动"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "一杯刚好"
+    }
+  ]
+}
