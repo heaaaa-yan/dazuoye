@@ -4,11 +4,13 @@
 
 今天的出品是晨光拿铁。120 mL 咖啡，140 mL 牛奶，杯顶再留 30 mL 给厚奶沫。萃取到 **39%** 时，我把模拟水箱清空了。杯底已经有了一小层咖啡，接下来的 96 mL 该怎么补上？
 
-[![一杯刚好作品预览，展示杯型校验、达温萃取、模拟缺水、手动补水与评价微调](docs/coffee-bar/espresso.webp)](https://github.com/heaaaa-yan/dazuoye/raw/refs/heads/main/docs/coffee-bar/just-right-coffee.mp4)
+## 作品演示
 
-**[▶ 打开完整演示 · 1 分 08 秒](https://github.com/heaaaa-yan/dazuoye/raw/refs/heads/main/docs/coffee-bar/just-right-coffee.mp4)**　·　[仓库内的 MP4 文件](docs/coffee-bar/just-right-coffee.mp4)　·　[冲煮规则与操作说明](docs/设计与演示.md)
+![一杯刚好完整演示，从选杯、缺水暂停、手动补水到出杯和口感微调](docs/coffee-bar/full-demo.webp)
 
-上方是约 18 秒的静音循环预览。完整版取自 DevEco Studio 的 Huawei_Phone 模拟器，配有中文说明、操作细节放大和音乐。视频按操作节奏剪辑，缩短了加热和暂停等待时间。
+演示全长 **1 分 08 秒**，静音循环播放。画面录自 Huawei_Phone 模拟器，保留了操作细节和中文字幕，缩短了加热和等待补水的时间。
+
+[冲煮规则与操作说明](docs/设计与演示.md)
 
 ## 今日菜单
 
